@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registration System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">Frugal Testing Software Engineer</p>
+      <h1>Intelligent Registration</h1>
+      <p class="subtitle">Smart validations, dynamic form logic, and automation-ready feedback.</p>
+    </section>
+
+    <section class="card">
+      <div id="formAlert" class="alert hidden" role="alert"></div>
+      <div id="errorSummary" class="summary hidden" role="alert" aria-live="polite"></div>
+
+      <form id="registrationForm" novalidate>
+        <div class="grid">
+          <label class="field">
+            <span>First Name <b>*</b></span>
+            <input type="text" id="firstName" name="firstName" required />
+            <small class="error" data-for="firstName"></small>
+          </label>
+
+          <label class="field">
+            <span>Last Name <b>*</b></span>
+            <input type="text" id="lastName" name="lastName" required />
+            <small class="error" data-for="lastName"></small>
+          </label>
+
+          <label class="field">
+            <span>Email <b>*</b></span>
+            <input type="email" id="email" name="email" required />
+            <small class="error" data-for="email"></small>
+          </label>
+
+          <label class="field">
+            <span>Phone Number <b>*</b></span>
+            <input type="tel" id="phone" name="phone" required placeholder="+1 555 123 4567" />
+            <small class="error" data-for="phone"></small>
+          </label>
+
+          <label class="field">
+            <span>Age</span>
+            <input type="number" id="age" name="age" min="1" max="120" />
+            <small class="error" data-for="age"></small>
+          </label>
+
+          <div class="field">
+            <span>Gender <b>*</b></span>
+            <div class="checks" id="genderGroup">
+              <label><input type="checkbox" name="gender" value="Male" /> Male</label>
+              <label><input type="checkbox" name="gender" value="Female" /> Female</label>
+              <label><input type="checkbox" name="gender" value="Other" /> Other</label>
+            </div>
+            <small class="error" data-for="gender"></small>
+          </div>
+
+          <label class="field full">
+            <span>Address</span>
+            <input type="text" id="address" name="address" />
+            <small class="error" data-for="address"></small>
+          </label>
+
+          <label class="field">
+            <span>Country</span>
+            <select id="country" name="country">
+              <option value="">Select a country</option>
+            </select>
+            <small class="error" data-for="country"></small>
+          </label>
+
+          <label class="field">
+            <span>State</span>
+            <select id="state" name="state" disabled>
+              <option value="">Select a state</option>
+            </select>
+            <small class="error" data-for="state"></small>
+          </label>
+
+          <label class="field">
+            <span>City</span>
+            <select id="city" name="city" disabled>
+              <option value="">Select a city</option>
+            </select>
+            <small class="error" data-for="city"></small>
+          </label>
+
+          <label class="field">
+            <span>Password</span>
+            <input type="password" id="password" name="password" />
+            <div class="meter">
+              <div id="strengthBar" class="bar"></div>
+              <span id="strengthLabel">Weak</span>
+            </div>
+            <small class="error" data-for="password"></small>
+          </label>
+
+          <label class="field">
+            <span>Confirm Password</span>
+            <input type="password" id="confirmPassword" name="confirmPassword" />
+            <small class="error" data-for="confirmPassword"></small>
+          </label>
+
+          <label class="field full terms">
+            <input type="checkbox" id="terms" name="terms" />
+            <span>I accept the Terms & Conditions <b>*</b></span>
+          </label>
+          <small class="error" data-for="terms"></small>
+        </div>
+
+        <button id="submitBtn" type="submit" disabled>Submit Registration</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
