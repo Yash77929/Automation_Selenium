@@ -4,10 +4,6 @@
 - Responsive registration form with client-side validation and dynamic dropdowns.
 - Java Selenium + TestNG automation covering negative, positive, and form-logic flows.
 
-## Run the UI
-Open in a browser:
-- `file:///Users/yashsingh/Documents/Automation_Testing/index.html`
-
 ## Run the automation (Java + Selenium + TestNG)
 Prereqs:
 - Java 11+
